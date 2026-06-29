@@ -1,2 +1,2 @@
 # AI-course-site
-Link : itiaihnfy.netlify.app
+Link : https//itiaihnfy.netlify.app
